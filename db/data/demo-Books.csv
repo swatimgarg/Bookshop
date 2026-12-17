@@ -1,4 +1,5 @@
-ID;title;author;stock
-1;Wuthering Heights;Emily Brontë;12
-2;Jane Eyre;Charlotte Brontë;7
-3;The Raven;Edgar Allan Poe;3
+ID;title;author;stock;price
+1;Wuthering Heights;Emily Brontë;12;11.11
+2;Jane Eyre;Charlotte Brontë;7;12.34
+3;The Raven;Edgar Allan Poe;3;13.13
+4;Eleonora;Edgar Allan Poe;14;14.00
