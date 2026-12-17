@@ -5,4 +5,5 @@ entity Books {
       title  : String(111);
       author : String(111);
       stock  : Integer;
+      price  : Decimal(6,2);
 }
