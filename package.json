@@ -17,7 +17,10 @@
     "requires": {
       "[production]": {
         "auth": "xsuaa"
-      }
+      },
+      "[development]": {
+        "auth": "dummy"
+      }      
     }
   }
 }
