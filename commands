@@ -1,0 +1,5 @@
+cds add hana,xsuaa,mta
+cds add approuter
+npm install
+mbt build
+cf deploy mta_archives/bookshop_1.0.0.mtar
